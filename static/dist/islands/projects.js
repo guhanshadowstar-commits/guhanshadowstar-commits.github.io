@@ -116,7 +116,7 @@ canvas.gf-art[data-ready] { opacity: 1; filter: none; }
   height: 184px;
   border-radius: 16px;
   overflow: hidden;
-  cursor: pointer;
+  cursor: var(--press, pointer);
   pointer-events: auto;
   background: linear-gradient(180deg, #ffffff 0%, #f2f2f0 100%);
   box-shadow:
@@ -275,7 +275,7 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; }
   position: absolute;
   inset: 0;
   z-index: 1;
-  cursor: pointer;
+  cursor: var(--press, pointer);
 }
 .gf-hit:focus-visible ~ .gf-label .gf-title { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 .gf-front:has(.gf-hit:focus-visible) .gf-front-rim path { stroke-width: 5; }
@@ -328,7 +328,7 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; }
   border-radius: 18px;
   display: grid;
   place-items: center;
-  cursor: pointer;
+  cursor: var(--press, pointer);
   transition: transform .35s var(--gf-spring), box-shadow .35s var(--gf-ease), background .35s var(--gf-ease);
 }
 .gf-key:hover { transform: translateY(-2px); }
@@ -402,7 +402,7 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; }
   font-size: 13.5px;
   font-weight: 450;
   color: #18181b;
-  cursor: pointer;
+  cursor: var(--press, pointer);
 }
 .gf-root[data-tone="dark"] .gf-menu-item { color: #f4f4f5; }
 .gf-menu-item:hover, .gf-menu-item:focus-visible { background: rgba(24, 24, 27, .07); }
