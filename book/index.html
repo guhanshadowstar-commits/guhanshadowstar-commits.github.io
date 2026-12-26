@@ -10,18 +10,23 @@
   <meta property="og:site_name" content="Leo Builds">
   <meta property="og:title" content="Book a Strategy Call — Leo Builds">
   <meta property="og:description" content="Book a free 30-minute strategy call with Leo Builds. Pick a time that suits you and we'll map out your website, automation or SaaS project.">
-  <link rel="icon" href="/static/img/favicon.svg?v=1796046144" type="image/svg+xml">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://guhanshadowstar-commits.github.io/book/">
+  <meta property="og:url" content="https://guhanshadowstar-commits.github.io/book/">
+  <link rel="icon" href="/static/img/favicon.svg?v=fcb4a839ae" type="image/svg+xml">
 
-  <!-- Google Fonts (free): Bebas Neue · Silkscreen · Outfit -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-
-  <!-- ONE core stylesheet + ONE core script for every page; "branch" files below load only where needed -->
-  <link rel="stylesheet" href="/static/dist/core.css?v=1796377235">
-  <link rel="stylesheet" href="/static/dist/booking.css?v=1796377235">
+  <!-- Self-hosted fonts, fetched before the CSS asks for them -->
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/outfit-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/silkscreen-latin-400-normal.woff2" crossorigin>
   
-  <script src="/static/js/boot.js?v=1796038640"></script>
+  <!-- ONE core stylesheet + ONE core script for every page; "branch" files below load only where needed -->
+  <link rel="stylesheet" href="/static/dist/core.css?v=74b16d249a">
+  <link rel="stylesheet" href="/static/dist/booking.css?v=03520798a8">
+  
+  <script src="/static/js/boot.js?v=26e02bcb01"></script>
+  <!-- Prepare a page as soon as its link is hovered or touched, so the click is instant -->
+  <script type="speculationrules">{"prerender": [{"eagerness": "moderate", "where": {"href_matches": ["/", "/services{/}?", "/work{/}?", "/about{/}?", "/book{/}?"]}}]}</script>
 </head>
 <body id="top" class="page-book ">
   <a class="skip" href="#main">Skip to content</a>
@@ -34,10 +39,10 @@
       <span class="brand__role">WEB · AUTOMATION · SOFTWARE</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="/">Home</a><a href="/services">Services</a><a href="/work">Work</a><a href="/about">About</a>
+      <a href="/">Home</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/about/">About</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav__book" href="/book" aria-current="page">
+      <a class="nav__book" href="/book/" aria-current="page">
         <span>Book a call</span>
         
         <span class="nav__spider-rig" aria-hidden="true">
@@ -70,8 +75,8 @@
   </header>
 
   <div class="menu" id="menu">
-    <a href="/" style="--i:0">Home</a><a href="/services" style="--i:1">Services</a><a href="/work" style="--i:2">Work</a><a href="/about" style="--i:3">About</a>
-    <a href="/book" style="--i:4" aria-current="page">Book a call</a>
+    <a href="/" style="--i:0">Home</a><a href="/services/" style="--i:1">Services</a><a href="/work/" style="--i:2">Work</a><a href="/about/" style="--i:3">About</a>
+    <a href="/book/" style="--i:4" aria-current="page">Book a call</a>
     <p class="menu__foot">hello@leobuilds.studio<br>+91 00000 00000</p>
   </div>
 
@@ -96,14 +101,14 @@
 <section class="sec on-cream ix-booking" style="padding-top:clamp(40px,5vw,72px)">
   <div class="wrap book">
 
-    <div class="bk" id="booking" data-today="2026-12-04" data-horizon="45" data-duration="30" data-wa="910000000000" data-brand="Leo Builds" data-tz="IST" data-static="1" data-weekdays="0,1,2,3,4,5" data-slots="10:00,11:00,12:00,14:00,15:00,16:00,17:00,18:00" data-notice="12" data-tzlabel="IST · UTC+5:30" data-email="hello@leobuilds.studio" data-reveal>
+    <div class="bk" id="booking" data-today="2026-12-26" data-horizon="45" data-duration="30" data-wa="910000000000" data-brand="Leo Builds" data-tz="IST" data-static="1" data-weekdays="0,1,2,3,4,5" data-slots="10:00,11:00,12:00,14:00,15:00,16:00,17:00,18:00" data-notice="12" data-tzlabel="IST · UTC+5:30" data-email="hello@leobuilds.studio" data-reveal>
       <div class="bk__head">
         <ol class="bk__steps" aria-label="Booking steps" style="list-style:none;margin:0;padding:0">
-          <li class="bk__step is-active" data-step="1"><b>1</b><span>Date &amp; time</span></li>
+          <li class="bk__step is-active" data-step="1" aria-current="step"><b>1</b><span>Date &amp; time</span></li>
           <li class="bk__bar" aria-hidden="true"></li>
           <li class="bk__step" data-step="2"><b>2</b><span>Your details</span></li>
           <li class="bk__bar" aria-hidden="true"></li>
-          <li class="bk__step" data-step="3"><b>3</b><span>Confirmed</span></li>
+          <li class="bk__step" data-step="3"><b>3</b><span>Send request</span></li>
         </ol>
         <span class="bk__tz"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.200 3 14.800 0 18M12 3c-3 3.200-3 14.800 0 18"/>
 </svg>IST · UTC+5:30</span>
@@ -112,8 +117,8 @@
       <div class="bk__body">
 
         <!-- step 1 · date & time -->
-        <section class="bk__pane" data-pane="1" tabindex="-1">
-          <h2 class="bk__h">Choose a day and time</h2>
+        <section class="bk__pane" data-pane="1" tabindex="-1" aria-labelledby="bk-h1">
+          <h2 class="bk__h" id="bk-h1">Choose a day and time</h2>
           <p class="bk__sub">Free 30-minute strategy call over video. Highlighted days have open slots.</p>
           <div class="bk__pick">
             <div class="cal">
@@ -143,8 +148,8 @@
         </section>
 
         <!-- step 2 · details -->
-        <section class="bk__pane" data-pane="2" tabindex="-1" hidden>
-          <h2 class="bk__h">Tell us a little about you</h2>
+        <section class="bk__pane" data-pane="2" tabindex="-1" aria-labelledby="bk-h2" hidden>
+          <h2 class="bk__h" id="bk-h2">Tell us a little about you</h2>
           <p class="bk__sub">So we can make the call genuinely useful.</p>
           <div class="sel-chip">
             <svg class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.500" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/>
@@ -172,24 +177,24 @@
               <button type="button" class="back-btn" id="back-1"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/>
 </svg>Back</button>
               <p class="form__note">By booking you agree to be contacted about your enquiry. We never share your details.</p>
-              <button class="btn btn--violet" id="submit" type="submit"><span class="btn__label">Confirm my booking</span><span class="btn__icon"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/>
+              <button class="btn btn--violet" id="submit" type="submit"><span class="btn__label">Continue to send</span><span class="btn__icon"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/>
 </svg></span></button>
             </div>
           </form>
         </section>
 
         <!-- step 3 · confirmed -->
-        <section class="bk__pane" data-pane="3" tabindex="-1" hidden>
+        <section class="bk__pane" data-pane="3" tabindex="-1" aria-labelledby="bk-h3" hidden>
           <div class="done">
             <svg class="done__tick" viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="48"/><path d="M32 54l14 14 27-30"/></svg>
-            <h3>You're booked, <em id="done-name"></em>.</h3>
+            <h2 class="done__title" id="bk-h3">You're booked, <em id="done-name"></em>.</h2>
             <p class="done__lead">Your slot is reserved. We'll email the meeting link to <b id="done-email"></b> before the call.</p>
             <div class="ticket">
               <div class="ticket__row"><span>Date</span><b id="done-date"></b></div>
               <div class="ticket__row"><span>Time</span><b id="done-time"></b></div>
               <div class="ticket__row" hidden><span>Your time</span><b id="done-local"></b></div>
               <div class="ticket__row"><span>Length</span><b>30 min · online</b></div>
-              <div class="ticket__ref"><span style="font:500 10.5px var(--f-mono);letter-spacing:.16em;color:rgba(233,251,249,.55)">REFERENCE</span><b id="done-ref"></b></div>
+              <div class="ticket__ref"><span>Reference</span><b id="done-ref"></b></div>
             </div>
             <div class="done__actions">
               <a class="btn btn--violet" id="done-ics" href="#" download>Add to calendar <span class="btn__icon"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.500" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/>
@@ -210,7 +215,7 @@
 
     <aside class="aside">
       <div class="aside__card" data-reveal="right">
-        <h3>What happens on the call</h3>
+        <h2>What happens on the call</h2>
         <ul class="checks"><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/>
 </svg>We map where your business is losing time, leads or money.</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/>
 </svg>You get honest advice on what to build first — and what to skip.</li><li><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/>
@@ -262,8 +267,8 @@
     <nav aria-label="Footer">
       <p class="footer__label">Explore</p>
       <div class="footer__links">
-        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services"><span class="wave-t">Services</span></a><a class="wave" href="/work"><span class="wave-t">Work</span></a><a class="wave" href="/about"><span class="wave-t">About</span></a>
-        <a class="wave" href="/book"><span class="wave-t">Book a call</span></a>
+        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services/"><span class="wave-t">Services</span></a><a class="wave" href="/work/"><span class="wave-t">Work</span></a><a class="wave" href="/about/"><span class="wave-t">About</span></a>
+        <a class="wave" href="/book/"><span class="wave-t">Book a call</span></a>
       </div>
     </nav>
 
@@ -290,23 +295,21 @@
 </svg></span></a>
   </div>
 
-  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=1796377236">
-    <script type="application/json">{"bookUrl": "/book", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=1796115113"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=1796136338"}, "year": 2026}</script>
+  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=deb4501770">
+    <script type="application/json">{"bookUrl": "/book/", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=0bd6e8c726"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=05b6efb9b9"}, "year": 2026}</script>
     <div class="ft-fallback wrap">
       <h2>Let’s build something <em>people notice.</em></h2>
       <p>Websites, automations and software for businesses that would rather be noticed than ignored.</p>
-      <a class="btn" href="/book">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
+      <a class="btn" href="/book/">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
 </svg></span></a>
       <p class="ft-copy">© 2026 Leo Builds. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
-  <div id="page-transition-root"></div>
   
-  <script type="module" src="/static/dist/islands/transition.js?v=1796377236"></script>
   
-  <script src="/static/dist/core.js?v=1796377235" defer></script>
-  <script src="/static/dist/booking.js?v=1796377235" defer></script>
+  <script src="/static/dist/core.js?v=c8cfdd425e" defer></script>
+  <script src="/static/dist/booking.js?v=abb90d393f" defer></script>
 </body>
 </html>

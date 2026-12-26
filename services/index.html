@@ -10,18 +10,23 @@
   <meta property="og:site_name" content="Leo Builds">
   <meta property="og:title" content="Services — Leo Builds">
   <meta property="og:description" content="Premium websites, business automation and software products. See what Leo Builds builds, how engagements work and what to expect.">
-  <link rel="icon" href="/static/img/favicon.svg?v=1796046144" type="image/svg+xml">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://guhanshadowstar-commits.github.io/services/">
+  <meta property="og:url" content="https://guhanshadowstar-commits.github.io/services/">
+  <link rel="icon" href="/static/img/favicon.svg?v=fcb4a839ae" type="image/svg+xml">
 
-  <!-- Google Fonts (free): Bebas Neue · Silkscreen · Outfit -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-
+  <!-- Self-hosted fonts, fetched before the CSS asks for them -->
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/outfit-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/silkscreen-latin-400-normal.woff2" crossorigin>
+  
   <!-- ONE core stylesheet + ONE core script for every page; "branch" files below load only where needed -->
-  <link rel="stylesheet" href="/static/dist/core.css?v=1796377235">
+  <link rel="stylesheet" href="/static/dist/core.css?v=74b16d249a">
   
   
-  <script src="/static/js/boot.js?v=1796038640"></script>
+  <script src="/static/js/boot.js?v=26e02bcb01"></script>
+  <!-- Prepare a page as soon as its link is hovered or touched, so the click is instant -->
+  <script type="speculationrules">{"prerender": [{"eagerness": "moderate", "where": {"href_matches": ["/", "/services{/}?", "/work{/}?", "/about{/}?", "/book{/}?"]}}]}</script>
 </head>
 <body id="top" class="page-services ix">
   <a class="skip" href="#main">Skip to content</a>
@@ -34,10 +39,10 @@
       <span class="brand__role">WEB · AUTOMATION · SOFTWARE</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="/">Home</a><a href="/services" aria-current="page">Services</a><a href="/work">Work</a><a href="/about">About</a>
+      <a href="/">Home</a><a href="/services/" aria-current="page">Services</a><a href="/work/">Work</a><a href="/about/">About</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav__book" href="/book">
+      <a class="nav__book" href="/book/">
         <span>Book a call</span>
         
         <span class="nav__spider-rig" aria-hidden="true">
@@ -70,8 +75,8 @@
   </header>
 
   <div class="menu" id="menu">
-    <a href="/" style="--i:0">Home</a><a href="/services" style="--i:1" aria-current="page">Services</a><a href="/work" style="--i:2">Work</a><a href="/about" style="--i:3">About</a>
-    <a href="/book" style="--i:4">Book a call</a>
+    <a href="/" style="--i:0">Home</a><a href="/services/" style="--i:1" aria-current="page">Services</a><a href="/work/" style="--i:2">Work</a><a href="/about/" style="--i:3">About</a>
+    <a href="/book/" style="--i:4">Book a call</a>
     <p class="menu__foot">hello@leobuilds.studio<br>+91 00000 00000</p>
   </div>
 
@@ -109,7 +114,7 @@
         <p class="ix-text">Fast, animated, search-ready websites that make a serious first impression and turn visitors into booked calls.</p>
         <ul class="ix-checks"><li>Brand-led UI design in Figma</li><li>Hand-coded, template-free build</li><li>Booking, forms &amp; WhatsApp integration</li><li>SEO foundations &amp; Core Web Vitals tuning</li><li>CMS or admin panel if you need to self-edit</li><li>Hosting setup, analytics &amp; handover</li></ul>
         <p class="ix-ideal"><b>Ideal for</b>Clinics, consultants, real estate, D2C brands, agencies, personal brands.</p>
-        <a class="ix-btn" href="/book">Discuss Premium Websites <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+        <a class="ix-btn" href="/book/">Discuss Premium Websites <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
       </div>
     </article>
@@ -123,7 +128,7 @@
         <p class="ix-text">We map the repetitive work in your business and replace it with reliable AI-powered workflows that run 24/7.</p>
         <ul class="ix-checks"><li>AI chat &amp; WhatsApp agents trained on your business</li><li>Lead capture → qualification → CRM, automatically</li><li>Invoice, quote and follow-up automation</li><li>Reporting dashboards that update themselves</li><li>Integrations with the tools you already use</li><li>Monitoring, error alerts &amp; monthly tuning</li></ul>
         <p class="ix-ideal"><b>Ideal for</b>Teams drowning in manual follow-ups, data entry and repeat questions.</p>
-        <a class="ix-btn" href="/book">Discuss AI Automation <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+        <a class="ix-btn" href="/book/">Discuss AI Automation <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
       </div>
     </article>
@@ -137,7 +142,7 @@
         <p class="ix-text">From an MVP idea to a subscription-ready platform: custom-built for you, or a proven SaaS foundation you can brand and launch.</p>
         <ul class="ix-checks"><li>Product strategy &amp; MVP scoping</li><li>Auth, roles, dashboards &amp; admin tools</li><li>Subscription billing &amp; payments</li><li>API design and third-party integrations</li><li>White-label SaaS foundations for fast launch</li><li>Deployment, scaling &amp; ongoing support</li></ul>
         <p class="ix-ideal"><b>Ideal for</b>Founders, agencies and operators who want recurring-revenue software.</p>
-        <a class="ix-btn" href="/book">Discuss SaaS Products <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+        <a class="ix-btn" href="/book/">Discuss SaaS Products <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
       </div>
     </article>
@@ -150,7 +155,7 @@
   <div class="wrap">
     <div class="ix-head">
   <p class="ix-index" data-reveal>03 / WAYS TO WORK TOGETHER</p>
-  <h2 class="ix-h2 split">Start small. <em>Scale when ready.</em></h2>
+  <h2 class="ix-h2 split" id="eng-title">Start small. <em>Scale when ready.</em></h2>
   <p class="ix-side" data-reveal>Every engagement is scoped on a free call, with a fixed quote before we start.</p>
 </div>
     <div class="ix-tiers">
@@ -160,7 +165,7 @@
         <h3>Launch</h3>
         <p class="ix-tier__line">One focused deliverable, shipped fast.</p>
         <ul class="ix-checks ix-checks--one"><li>Premium website or landing page</li><li>Single automation workflow</li><li>2 rounds of refinement</li><li>Handover &amp; training</li></ul>
-        <a class="ix-btn ix-btn--ghost" href="/book">Get a quote <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+        <a class="ix-btn ix-btn--ghost" href="/book/">Get a quote <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
       </article>
       
@@ -169,7 +174,7 @@
         <h3>Automate</h3>
         <p class="ix-tier__line">Your business, running on rails.</p>
         <ul class="ix-checks ix-checks--one"><li>Website + connected automations</li><li>AI agent on WhatsApp / web chat</li><li>CRM &amp; reporting pipeline</li><li>30 days priority support</li></ul>
-        <a class="ix-btn" href="/book">Get a quote <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+        <a class="ix-btn" href="/book/">Get a quote <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
       </article>
       
@@ -178,7 +183,7 @@
         <h3>Scale</h3>
         <p class="ix-tier__line">A long-term product &amp; systems partner.</p>
         <ul class="ix-checks ix-checks--one"><li>Custom SaaS or internal platform</li><li>Dedicated build sprints</li><li>Monthly strategy &amp; optimisation</li><li>Retainer with priority queue</li></ul>
-        <a class="ix-btn ix-btn--ghost" href="/book">Get a quote <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+        <a class="ix-btn ix-btn--ghost" href="/book/">Get a quote <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
       </article>
       
@@ -191,7 +196,7 @@
   <div class="wrap">
     <div class="ix-head">
   <p class="ix-index" data-reveal>04 / OUR PROCESS</p>
-  <h2 class="ix-h2 split">Clear steps. <em>No surprises.</em></h2>
+  <h2 class="ix-h2 split" id="proc-title">Clear steps. <em>No surprises.</em></h2>
   
 </div>
     <ol class="ix-path steps">
@@ -214,10 +219,10 @@
     <div class="ix-split__side">
       <div class="ix-head">
   <p class="ix-index" data-reveal>05 / FAQ</p>
-  <h2 class="ix-h2 split">Good questions, <em>straight answers.</em></h2>
+  <h2 class="ix-h2 split" id="faq-title">Good questions, <em>straight answers.</em></h2>
   
 </div>
-      <a class="ix-link" href="/book">Still unsure? Book a call <svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
+      <a class="ix-link" href="/book/">Still unsure? Book a call <svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
 </svg></a>
     </div>
     <div class="ix-faq" data-reveal>
@@ -263,7 +268,7 @@
       <p class="ix-cta__kicker">Now booking projects</p>
       <h2 id="cta-title">Let’s build<br>together<em>.</em></h2>
       <p class="ix-cta__text">Websites, automations or software: tell us what you’re working on and book a free 30-minute strategy call. No pitch, just a clear plan.</p>
-      <a class="ix-cta__btn" href="/book">Book a strategy call <span><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+      <a class="ix-cta__btn" href="/book/">Book a strategy call <span><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
     </div>
     <ul class="ix-cta__list">
@@ -292,8 +297,8 @@
     <nav aria-label="Footer">
       <p class="footer__label">Explore</p>
       <div class="footer__links">
-        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services"><span class="wave-t">Services</span></a><a class="wave" href="/work"><span class="wave-t">Work</span></a><a class="wave" href="/about"><span class="wave-t">About</span></a>
-        <a class="wave" href="/book"><span class="wave-t">Book a call</span></a>
+        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services/"><span class="wave-t">Services</span></a><a class="wave" href="/work/"><span class="wave-t">Work</span></a><a class="wave" href="/about/"><span class="wave-t">About</span></a>
+        <a class="wave" href="/book/"><span class="wave-t">Book a call</span></a>
       </div>
     </nav>
 
@@ -320,23 +325,21 @@
 </svg></span></a>
   </div>
 
-  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=1796377236">
-    <script type="application/json">{"bookUrl": "/book", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=1796115113"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=1796136338"}, "year": 2026}</script>
+  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=deb4501770">
+    <script type="application/json">{"bookUrl": "/book/", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=0bd6e8c726"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=05b6efb9b9"}, "year": 2026}</script>
     <div class="ft-fallback wrap">
       <h2>Let’s build something <em>people notice.</em></h2>
       <p>Websites, automations and software for businesses that would rather be noticed than ignored.</p>
-      <a class="btn" href="/book">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
+      <a class="btn" href="/book/">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
 </svg></span></a>
       <p class="ft-copy">© 2026 Leo Builds. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
-  <div id="page-transition-root"></div>
   
-  <script type="module" src="/static/dist/islands/transition.js?v=1796377236"></script>
   
-  <script src="/static/dist/core.js?v=1796377235" defer></script>
+  <script src="/static/dist/core.js?v=c8cfdd425e" defer></script>
   
 </body>
 </html>

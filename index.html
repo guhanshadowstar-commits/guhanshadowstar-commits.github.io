@@ -10,18 +10,23 @@
   <meta property="og:site_name" content="Leo Builds">
   <meta property="og:title" content="Leo Builds — Websites, Automations & Software">
   <meta property="og:description" content="Leo Builds designs premium websites, builds quiet business automations and ships software that works. Book a free strategy call.">
-  <link rel="icon" href="/static/img/favicon.svg?v=1796046144" type="image/svg+xml">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://guhanshadowstar-commits.github.io/">
+  <meta property="og:url" content="https://guhanshadowstar-commits.github.io/">
+  <link rel="icon" href="/static/img/favicon.svg?v=fcb4a839ae" type="image/svg+xml">
 
-  <!-- Google Fonts (free): Bebas Neue · Silkscreen · Outfit -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-
-  <!-- ONE core stylesheet + ONE core script for every page; "branch" files below load only where needed -->
-  <link rel="stylesheet" href="/static/dist/core.css?v=1796377235">
+  <!-- Self-hosted fonts, fetched before the CSS asks for them -->
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/outfit-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/silkscreen-latin-400-normal.woff2" crossorigin>
   
-  <link rel="preload" as="image" type="image/webp" href="/static/img/jupiter-hero.webp?v=1796113160">
-  <script src="/static/js/boot.js?v=1796038640"></script>
+  <!-- ONE core stylesheet + ONE core script for every page; "branch" files below load only where needed -->
+  <link rel="stylesheet" href="/static/dist/core.css?v=74b16d249a">
+  
+  <link rel="preload" as="image" type="image/webp" href="/static/img/jupiter-hero.webp?v=50fee9fa44">
+  <script src="/static/js/boot.js?v=26e02bcb01"></script>
+  <!-- Prepare a page as soon as its link is hovered or touched, so the click is instant -->
+  <script type="speculationrules">{"prerender": [{"eagerness": "moderate", "where": {"href_matches": ["/", "/services{/}?", "/work{/}?", "/about{/}?", "/book{/}?"]}}]}</script>
 </head>
 <body id="top" class="page-home portfolio-home">
   <a class="skip" href="#main">Skip to content</a>
@@ -34,10 +39,10 @@
       <span class="brand__role">WEB · AUTOMATION · SOFTWARE</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="/" aria-current="page">Home</a><a href="/services">Services</a><a href="/work">Work</a><a href="/about">About</a>
+      <a href="/" aria-current="page">Home</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/about/">About</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav__book" href="/book">
+      <a class="nav__book" href="/book/">
         <span>Book a call</span>
         
         <span class="nav__spider-rig" aria-hidden="true">
@@ -70,15 +75,15 @@
   </header>
 
   <div class="menu" id="menu">
-    <a href="/" style="--i:0" aria-current="page">Home</a><a href="/services" style="--i:1">Services</a><a href="/work" style="--i:2">Work</a><a href="/about" style="--i:3">About</a>
-    <a href="/book" style="--i:4">Book a call</a>
+    <a href="/" style="--i:0" aria-current="page">Home</a><a href="/services/" style="--i:1">Services</a><a href="/work/" style="--i:2">Work</a><a href="/about/" style="--i:3">About</a>
+    <a href="/book/" style="--i:4">Book a call</a>
     <p class="menu__foot">hello@leobuilds.studio<br>+91 00000 00000</p>
   </div>
 
   <main id="main">
 <section class="folio-hero" aria-labelledby="hero-title"
-  data-jupiter="/static/img/jupiter-hero.webp?v=1796113160" data-pebble="/static/img/asteroid-pebble.webp?v=1796113170" data-meteor="/static/img/asteroid-flight.webp?v=1796113169"
-  data-io="/static/img/jupiter-moon-io.webp?v=1796113174" data-europa="/static/img/jupiter-moon-europa.webp?v=1796113177" data-ganymede="/static/img/jupiter-moon-ganymede.webp?v=1796113181" data-callisto="/static/img/jupiter-moon-callisto.webp?v=1796113187">
+  data-jupiter="/static/img/jupiter-hero.webp?v=50fee9fa44" data-pebble="/static/img/asteroid-pebble.webp?v=5ed282d846" data-meteor="/static/img/asteroid-flight.webp?v=35a8eb7dc0"
+  data-io="/static/img/jupiter-moon-io.webp?v=0b133a4b45" data-europa="/static/img/jupiter-moon-europa.webp?v=0c277e88d6" data-ganymede="/static/img/jupiter-moon-ganymede.webp?v=7f840d7873" data-callisto="/static/img/jupiter-moon-callisto.webp?v=35775f7bbd">
   <div class="folio-grid"></div>
   <div class="wrap folio-hero__inner">
     <div class="folio-copy">
@@ -86,11 +91,11 @@
       <h1 id="hero-title" data-reveal class="folio-title">WE BUILD<br><em>WHAT MOVES</em><br>BUSINESS.</h1>
       <p class="folio-lead" data-reveal>Leo Builds turns ambitious ideas into fast websites, calm automations, and software people genuinely enjoy using.</p>
       <div class="folio-actions" data-reveal>
-        <a href="/book" class="folio-btn">START A PROJECT <b>↗</b></a>
+        <a href="/book/" class="folio-btn">START A PROJECT <b>↗</b></a>
         <a href="#featured" class="folio-textlink">VIEW SELECTED WORK <span>↓</span></a>
       </div>
     </div>
-    <div class="folio-orbit asteroid-visual" data-reveal="zoom" aria-label="An interactive asteroid belt orbiting a planet">
+    <div class="folio-orbit asteroid-visual" data-reveal="zoom" role="group" aria-label="An interactive asteroid belt orbiting a planet">
       <canvas id="asteroid-canvas" aria-hidden="true"></canvas>
       <div class="orbit-chip chip-one">WEB / 01</div><div class="orbit-chip chip-two">AI / 02</div><div class="orbit-chip chip-three">SaaS / 03</div>
       <p class="orbit-stamp">DESIGN<br>WITH<br>INTENT</p>
@@ -107,15 +112,15 @@
   </div>
   <div class="wrap folio-services">
     
-    <a href="/services#websites" class="folio-service" data-reveal>
+    <a href="/services/#websites" class="folio-service" data-reveal>
       <span class="folio-service__n">01</span><h3>Premium Websites</h3><p>Fast, animated, search-ready websites that make a serious first impression and turn visitors into booked calls.</p><b>↗</b>
     </a>
     
-    <a href="/services#automation" class="folio-service" data-reveal>
+    <a href="/services/#automation" class="folio-service" data-reveal>
       <span class="folio-service__n">02</span><h3>AI Automation</h3><p>We map the repetitive work in your business and replace it with reliable AI-powered workflows that run 24/7.</p><b>↗</b>
     </a>
     
-    <a href="/services#saas" class="folio-service" data-reveal>
+    <a href="/services/#saas" class="folio-service" data-reveal>
       <span class="folio-service__n">03</span><h3>SaaS Products</h3><p>From an MVP idea to a subscription-ready platform: custom-built for you, or a proven SaaS foundation you can brand and launch.</p><b>↗</b>
     </a>
     
@@ -124,39 +129,39 @@
 
 <section class="folio-work" id="featured">
   <div class="wrap">
-    <div class="folio-sectionhead"><p>02 / SELECTED WORK</p><a href="/work">ALL PROJECTS ↗</a></div>
+    <div class="folio-sectionhead"><p>02 / SELECTED WORK</p><a href="/work/">ALL PROJECTS ↗</a></div>
     <h2>Proof, not promises.</h2>
-    <div class="pf-root" data-island="projects" data-src="/static/dist/islands/projects.js?v=1796377236">
-      <script type="application/json">{"folders": [{"art": "dusk", "desc": "Fast, cinematic sites that turn visitors into enquiries.", "files": [{"art": "verdant", "href": "/work#el-vynce", "meta": "2026 \u00b7 Live", "name": "El Vynce"}], "label": "Websites", "meta": "1 projects", "placement": "bottom-left", "seed": 7}, {"art": "ember", "desc": "Agents and workflows that take repeat work off your plate.", "files": [{"art": "ember", "href": "/work#sinamika-imessage-assistant", "meta": "2026 \u00b7 Local", "name": "Sinamika"}, {"art": "aurora", "href": "/work#telegram-ai-chatbot", "meta": "2026 \u00b7 Built", "name": "Telegram AI Chatbot"}, {"art": "dusk", "href": "/work#vapi-call-agent", "meta": "2026 \u00b7 Built", "name": "Vapi Call Agent"}, {"art": "glacier", "href": "/work#gmail-to-google-sheets", "meta": "2026 \u00b7 Built", "name": "Gmail to Google Sheets"}, {"art": "ember", "href": "/work#telegram-task-assistant", "meta": "2026 \u00b7 Built", "name": "Telegram Task Assistant"}, {"art": "verdant", "href": "/work#youtube-thumbnail-generator", "meta": "2026 \u00b7 Built", "name": "YouTube Thumbnail Generator"}, {"art": "ember", "href": "/work#el-vynce-telegram-assistant", "meta": "2026 \u00b7 Built", "name": "El Vynce Telegram Assistant"}, {"art": "aurora", "href": "/work#meeting-follow-up-automation", "meta": "2026 \u00b7 Built", "name": "Meeting Follow-up Automation"}, {"art": "dusk", "href": "/work#legal-firm-booking-system", "meta": "2026 \u00b7 Built", "name": "Legal Firm Booking System"}, {"art": "glacier", "href": "/work#telegram-reply-lead-bot", "meta": "2026 \u00b7 Built", "name": "Telegram Reply-Lead Bot"}], "label": "AI Automation", "meta": "10 projects", "placement": "bottom-left", "seed": 11}, {"art": "aurora", "desc": "Useful apps and products for reading, focus and everyday finances.", "files": [{"art": "ember", "href": "/work#monk-mode", "meta": "2026 \u00b7 Live", "name": "Monk Mode"}, {"art": "verdant", "href": "/work#crochet-bible", "meta": "2026 \u00b7 Live", "name": "Crochet Bible"}, {"art": "ember", "href": "/work#my-money", "meta": "2026 \u00b7 Local", "name": "My Money"}], "label": "Apps \u0026 Software", "meta": "3 projects", "placement": "bottom-left", "seed": 3}], "hint": "Hover to lean \u00b7 click to open \u00b7 pick a file", "links": {"book": "/book", "work": "/work"}, "tone": "light"}</script>
+    <div class="pf-root" data-island="projects" data-src="/static/dist/islands/projects.js?v=2e18141454">
+      <script type="application/json">{"folders": [{"art": "dusk", "desc": "Fast, cinematic sites that turn visitors into enquiries.", "files": [{"art": "verdant", "href": "/work/#el-vynce", "meta": "2026 \u00b7 Live", "name": "El Vynce"}], "label": "Websites", "meta": "1 project", "placement": "bottom-left", "seed": 7}, {"art": "ember", "desc": "Agents and workflows that take repeat work off your plate.", "files": [{"art": "ember", "href": "/work/#sinamika-imessage-assistant", "meta": "2026 \u00b7 Local", "name": "Sinamika"}, {"art": "aurora", "href": "/work/#telegram-ai-chatbot", "meta": "2026 \u00b7 Built", "name": "Telegram AI Chatbot"}, {"art": "dusk", "href": "/work/#vapi-call-agent", "meta": "2026 \u00b7 Built", "name": "Vapi Call Agent"}, {"art": "glacier", "href": "/work/#gmail-to-google-sheets", "meta": "2026 \u00b7 Built", "name": "Gmail to Google Sheets"}, {"art": "ember", "href": "/work/#telegram-task-assistant", "meta": "2026 \u00b7 Built", "name": "Telegram Task Assistant"}, {"art": "verdant", "href": "/work/#youtube-thumbnail-generator", "meta": "2026 \u00b7 Built", "name": "YouTube Thumbnail Generator"}, {"art": "ember", "href": "/work/#el-vynce-telegram-assistant", "meta": "2026 \u00b7 Built", "name": "El Vynce Telegram Assistant"}, {"art": "aurora", "href": "/work/#meeting-follow-up-automation", "meta": "2026 \u00b7 Built", "name": "Meeting Follow-up Automation"}, {"art": "dusk", "href": "/work/#legal-firm-booking-system", "meta": "2026 \u00b7 Built", "name": "Legal Firm Booking System"}, {"art": "glacier", "href": "/work/#telegram-reply-lead-bot", "meta": "2026 \u00b7 Built", "name": "Telegram Reply-Lead Bot"}], "label": "AI Automation", "meta": "10 projects", "placement": "bottom-left", "seed": 11}, {"art": "aurora", "desc": "Useful apps and products for reading, focus and everyday finances.", "files": [{"art": "ember", "href": "/work/#monk-mode", "meta": "2026 \u00b7 Live", "name": "Monk Mode"}, {"art": "verdant", "href": "/work/#crochet-bible", "meta": "2026 \u00b7 Live", "name": "Crochet Bible"}, {"art": "ember", "href": "/work/#my-money", "meta": "2026 \u00b7 Local", "name": "My Money"}], "label": "Apps \u0026 Software", "meta": "3 projects", "placement": "bottom-left", "seed": 3}], "hint": "Hover to lean \u00b7 click to open \u00b7 pick a file", "links": {"book": "/book/", "work": "/work/"}, "tone": "light"}</script>
       <ul class="pf-fallback">
         
-        <li><a href="/work#el-vynce"><span>Websites</span><b>El Vynce</b><i>2026 · Live</i></a></li>
+        <li><a href="/work/#el-vynce"><span>Websites</span><b>El Vynce</b><i>2026 · Live</i></a></li>
         
-        <li><a href="/work#sinamika-imessage-assistant"><span>AI Automation</span><b>Sinamika</b><i>2026 · Local</i></a></li>
+        <li><a href="/work/#sinamika-imessage-assistant"><span>AI Automation</span><b>Sinamika</b><i>2026 · Local</i></a></li>
         
-        <li><a href="/work#telegram-ai-chatbot"><span>AI Automation</span><b>Telegram AI Chatbot</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#telegram-ai-chatbot"><span>AI Automation</span><b>Telegram AI Chatbot</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#vapi-call-agent"><span>AI Automation</span><b>Vapi Call Agent</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#vapi-call-agent"><span>AI Automation</span><b>Vapi Call Agent</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#gmail-to-google-sheets"><span>AI Automation</span><b>Gmail to Google Sheets</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#gmail-to-google-sheets"><span>AI Automation</span><b>Gmail to Google Sheets</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#telegram-task-assistant"><span>AI Automation</span><b>Telegram Task Assistant</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#telegram-task-assistant"><span>AI Automation</span><b>Telegram Task Assistant</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#youtube-thumbnail-generator"><span>AI Automation</span><b>YouTube Thumbnail Generator</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#youtube-thumbnail-generator"><span>AI Automation</span><b>YouTube Thumbnail Generator</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#el-vynce-telegram-assistant"><span>AI Automation</span><b>El Vynce Telegram Assistant</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#el-vynce-telegram-assistant"><span>AI Automation</span><b>El Vynce Telegram Assistant</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#meeting-follow-up-automation"><span>AI Automation</span><b>Meeting Follow-up Automation</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#meeting-follow-up-automation"><span>AI Automation</span><b>Meeting Follow-up Automation</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#legal-firm-booking-system"><span>AI Automation</span><b>Legal Firm Booking System</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#legal-firm-booking-system"><span>AI Automation</span><b>Legal Firm Booking System</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#telegram-reply-lead-bot"><span>AI Automation</span><b>Telegram Reply-Lead Bot</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#telegram-reply-lead-bot"><span>AI Automation</span><b>Telegram Reply-Lead Bot</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#monk-mode"><span>Apps &amp; Software</span><b>Monk Mode</b><i>2026 · Live</i></a></li>
+        <li><a href="/work/#monk-mode"><span>Apps &amp; Software</span><b>Monk Mode</b><i>2026 · Live</i></a></li>
         
-        <li><a href="/work#crochet-bible"><span>Apps &amp; Software</span><b>Crochet Bible</b><i>2026 · Live</i></a></li>
+        <li><a href="/work/#crochet-bible"><span>Apps &amp; Software</span><b>Crochet Bible</b><i>2026 · Live</i></a></li>
         
-        <li><a href="/work#my-money"><span>Apps &amp; Software</span><b>My Money</b><i>2026 · Local</i></a></li>
+        <li><a href="/work/#my-money"><span>Apps &amp; Software</span><b>My Money</b><i>2026 · Local</i></a></li>
         
       </ul>
     </div>
@@ -174,7 +179,7 @@
 </section>
 
 <section class="folio-cta">
-  <div class="wrap"><p>YOUR NEXT MOVE / 2026</p><h2>Have something<br><em>worth building?</em></h2><a href="/book">LET'S TALK <span>↗</span></a></div>
+  <div class="wrap"><p>YOUR NEXT MOVE / 2026</p><h2>Have something<br><em>worth building?</em></h2><a href="/book/">LET'S TALK <span>↗</span></a></div>
 </section>
 </main>
 
@@ -188,8 +193,8 @@
     <nav aria-label="Footer">
       <p class="footer__label">Explore</p>
       <div class="footer__links">
-        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services"><span class="wave-t">Services</span></a><a class="wave" href="/work"><span class="wave-t">Work</span></a><a class="wave" href="/about"><span class="wave-t">About</span></a>
-        <a class="wave" href="/book"><span class="wave-t">Book a call</span></a>
+        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services/"><span class="wave-t">Services</span></a><a class="wave" href="/work/"><span class="wave-t">Work</span></a><a class="wave" href="/about/"><span class="wave-t">About</span></a>
+        <a class="wave" href="/book/"><span class="wave-t">Book a call</span></a>
       </div>
     </nav>
 
@@ -216,23 +221,21 @@
 </svg></span></a>
   </div>
 
-  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=1796377236">
-    <script type="application/json">{"bookUrl": "/book", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=1796115113"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=1796136338"}, "year": 2026}</script>
+  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=deb4501770">
+    <script type="application/json">{"bookUrl": "/book/", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=0bd6e8c726"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=05b6efb9b9"}, "year": 2026}</script>
     <div class="ft-fallback wrap">
       <h2>Let’s build something <em>people notice.</em></h2>
       <p>Websites, automations and software for businesses that would rather be noticed than ignored.</p>
-      <a class="btn" href="/book">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
+      <a class="btn" href="/book/">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
 </svg></span></a>
       <p class="ft-copy">© 2026 Leo Builds. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
-  <div id="page-transition-root"></div>
   
-  <script type="module" src="/static/dist/islands/transition.js?v=1796377236"></script>
   
-  <script src="/static/dist/core.js?v=1796377235" defer></script>
-  <script src="/static/dist/home.js?v=1796377235" defer></script>
+  <script src="/static/dist/core.js?v=c8cfdd425e" defer></script>
+  <script src="/static/dist/home.js?v=f33486cffa" defer></script>
 </body>
 </html>

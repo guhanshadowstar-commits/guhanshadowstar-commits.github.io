@@ -10,18 +10,23 @@
   <meta property="og:site_name" content="Leo Builds">
   <meta property="og:title" content="Work — Leo Builds">
   <meta property="og:description" content="Selected websites, automations and software products built by Leo Builds.">
-  <link rel="icon" href="/static/img/favicon.svg?v=1796046144" type="image/svg+xml">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://guhanshadowstar-commits.github.io/work/">
+  <meta property="og:url" content="https://guhanshadowstar-commits.github.io/work/">
+  <link rel="icon" href="/static/img/favicon.svg?v=fcb4a839ae" type="image/svg+xml">
 
-  <!-- Google Fonts (free): Bebas Neue · Silkscreen · Outfit -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-
+  <!-- Self-hosted fonts, fetched before the CSS asks for them -->
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/outfit-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/silkscreen-latin-400-normal.woff2" crossorigin>
+  
   <!-- ONE core stylesheet + ONE core script for every page; "branch" files below load only where needed -->
-  <link rel="stylesheet" href="/static/dist/core.css?v=1796377235">
+  <link rel="stylesheet" href="/static/dist/core.css?v=74b16d249a">
   
   
-  <script src="/static/js/boot.js?v=1796038640"></script>
+  <script src="/static/js/boot.js?v=26e02bcb01"></script>
+  <!-- Prepare a page as soon as its link is hovered or touched, so the click is instant -->
+  <script type="speculationrules">{"prerender": [{"eagerness": "moderate", "where": {"href_matches": ["/", "/services{/}?", "/work{/}?", "/about{/}?", "/book{/}?"]}}]}</script>
 </head>
 <body id="top" class="page-work ix">
   <a class="skip" href="#main">Skip to content</a>
@@ -34,10 +39,10 @@
       <span class="brand__role">WEB · AUTOMATION · SOFTWARE</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="/">Home</a><a href="/services">Services</a><a href="/work" aria-current="page">Work</a><a href="/about">About</a>
+      <a href="/">Home</a><a href="/services/">Services</a><a href="/work/" aria-current="page">Work</a><a href="/about/">About</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav__book" href="/book">
+      <a class="nav__book" href="/book/">
         <span>Book a call</span>
         
         <span class="nav__spider-rig" aria-hidden="true">
@@ -70,8 +75,8 @@
   </header>
 
   <div class="menu" id="menu">
-    <a href="/" style="--i:0">Home</a><a href="/services" style="--i:1">Services</a><a href="/work" style="--i:2" aria-current="page">Work</a><a href="/about" style="--i:3">About</a>
-    <a href="/book" style="--i:4">Book a call</a>
+    <a href="/" style="--i:0">Home</a><a href="/services/" style="--i:1">Services</a><a href="/work/" style="--i:2" aria-current="page">Work</a><a href="/about/" style="--i:3">About</a>
+    <a href="/book/" style="--i:4">Book a call</a>
     <p class="menu__foot">hello@leobuilds.studio<br>+91 00000 00000</p>
   </div>
 
@@ -103,40 +108,40 @@
   <div class="wrap">
     <div class="ix-head">
   <p class="ix-index" data-reveal>01 / THE ARCHIVE</p>
-  <h2 class="ix-h2 split">Three folders. <em>Every project inside.</em></h2>
+  <h2 class="ix-h2 split" id="archive-title">Three folders. <em>Every project inside.</em></h2>
   <p class="ix-side" data-reveal>Hover a folder to lean its glass, click to open it, then pick a file to read the case study.</p>
 </div>
-    <div class="pf-root" data-island="projects" data-src="/static/dist/islands/projects.js?v=1796377236">
-      <script type="application/json">{"folders": [{"art": "dusk", "desc": "Fast, cinematic sites that turn visitors into enquiries.", "files": [{"art": "verdant", "href": "/work#el-vynce", "meta": "2026 \u00b7 Live", "name": "El Vynce"}], "label": "Websites", "meta": "1 projects", "placement": "bottom-left", "seed": 7}, {"art": "ember", "desc": "Agents and workflows that take repeat work off your plate.", "files": [{"art": "ember", "href": "/work#sinamika-imessage-assistant", "meta": "2026 \u00b7 Local", "name": "Sinamika"}, {"art": "aurora", "href": "/work#telegram-ai-chatbot", "meta": "2026 \u00b7 Built", "name": "Telegram AI Chatbot"}, {"art": "dusk", "href": "/work#vapi-call-agent", "meta": "2026 \u00b7 Built", "name": "Vapi Call Agent"}, {"art": "glacier", "href": "/work#gmail-to-google-sheets", "meta": "2026 \u00b7 Built", "name": "Gmail to Google Sheets"}, {"art": "ember", "href": "/work#telegram-task-assistant", "meta": "2026 \u00b7 Built", "name": "Telegram Task Assistant"}, {"art": "verdant", "href": "/work#youtube-thumbnail-generator", "meta": "2026 \u00b7 Built", "name": "YouTube Thumbnail Generator"}, {"art": "ember", "href": "/work#el-vynce-telegram-assistant", "meta": "2026 \u00b7 Built", "name": "El Vynce Telegram Assistant"}, {"art": "aurora", "href": "/work#meeting-follow-up-automation", "meta": "2026 \u00b7 Built", "name": "Meeting Follow-up Automation"}, {"art": "dusk", "href": "/work#legal-firm-booking-system", "meta": "2026 \u00b7 Built", "name": "Legal Firm Booking System"}, {"art": "glacier", "href": "/work#telegram-reply-lead-bot", "meta": "2026 \u00b7 Built", "name": "Telegram Reply-Lead Bot"}], "label": "AI Automation", "meta": "10 projects", "placement": "bottom-left", "seed": 11}, {"art": "aurora", "desc": "Useful apps and products for reading, focus and everyday finances.", "files": [{"art": "ember", "href": "/work#monk-mode", "meta": "2026 \u00b7 Live", "name": "Monk Mode"}, {"art": "verdant", "href": "/work#crochet-bible", "meta": "2026 \u00b7 Live", "name": "Crochet Bible"}, {"art": "ember", "href": "/work#my-money", "meta": "2026 \u00b7 Local", "name": "My Money"}], "label": "Apps \u0026 Software", "meta": "3 projects", "placement": "bottom-left", "seed": 3}], "hint": "Hover to lean \u00b7 click to open \u00b7 pick a file", "links": {"book": "/book", "work": "/work"}, "tone": "dark"}</script>
+    <div class="pf-root" data-island="projects" data-src="/static/dist/islands/projects.js?v=2e18141454">
+      <script type="application/json">{"folders": [{"art": "dusk", "desc": "Fast, cinematic sites that turn visitors into enquiries.", "files": [{"art": "verdant", "href": "/work/#el-vynce", "meta": "2026 \u00b7 Live", "name": "El Vynce"}], "label": "Websites", "meta": "1 project", "placement": "bottom-left", "seed": 7}, {"art": "ember", "desc": "Agents and workflows that take repeat work off your plate.", "files": [{"art": "ember", "href": "/work/#sinamika-imessage-assistant", "meta": "2026 \u00b7 Local", "name": "Sinamika"}, {"art": "aurora", "href": "/work/#telegram-ai-chatbot", "meta": "2026 \u00b7 Built", "name": "Telegram AI Chatbot"}, {"art": "dusk", "href": "/work/#vapi-call-agent", "meta": "2026 \u00b7 Built", "name": "Vapi Call Agent"}, {"art": "glacier", "href": "/work/#gmail-to-google-sheets", "meta": "2026 \u00b7 Built", "name": "Gmail to Google Sheets"}, {"art": "ember", "href": "/work/#telegram-task-assistant", "meta": "2026 \u00b7 Built", "name": "Telegram Task Assistant"}, {"art": "verdant", "href": "/work/#youtube-thumbnail-generator", "meta": "2026 \u00b7 Built", "name": "YouTube Thumbnail Generator"}, {"art": "ember", "href": "/work/#el-vynce-telegram-assistant", "meta": "2026 \u00b7 Built", "name": "El Vynce Telegram Assistant"}, {"art": "aurora", "href": "/work/#meeting-follow-up-automation", "meta": "2026 \u00b7 Built", "name": "Meeting Follow-up Automation"}, {"art": "dusk", "href": "/work/#legal-firm-booking-system", "meta": "2026 \u00b7 Built", "name": "Legal Firm Booking System"}, {"art": "glacier", "href": "/work/#telegram-reply-lead-bot", "meta": "2026 \u00b7 Built", "name": "Telegram Reply-Lead Bot"}], "label": "AI Automation", "meta": "10 projects", "placement": "bottom-left", "seed": 11}, {"art": "aurora", "desc": "Useful apps and products for reading, focus and everyday finances.", "files": [{"art": "ember", "href": "/work/#monk-mode", "meta": "2026 \u00b7 Live", "name": "Monk Mode"}, {"art": "verdant", "href": "/work/#crochet-bible", "meta": "2026 \u00b7 Live", "name": "Crochet Bible"}, {"art": "ember", "href": "/work/#my-money", "meta": "2026 \u00b7 Local", "name": "My Money"}], "label": "Apps \u0026 Software", "meta": "3 projects", "placement": "bottom-left", "seed": 3}], "hint": "Hover to lean \u00b7 click to open \u00b7 pick a file", "links": {"book": "/book/", "work": "/work/"}, "tone": "dark"}</script>
       <ul class="pf-fallback">
         
-        <li><a href="/work#el-vynce"><span>Websites</span><b>El Vynce</b><i>2026 · Live</i></a></li>
+        <li><a href="/work/#el-vynce"><span>Websites</span><b>El Vynce</b><i>2026 · Live</i></a></li>
         
-        <li><a href="/work#sinamika-imessage-assistant"><span>AI Automation</span><b>Sinamika</b><i>2026 · Local</i></a></li>
+        <li><a href="/work/#sinamika-imessage-assistant"><span>AI Automation</span><b>Sinamika</b><i>2026 · Local</i></a></li>
         
-        <li><a href="/work#telegram-ai-chatbot"><span>AI Automation</span><b>Telegram AI Chatbot</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#telegram-ai-chatbot"><span>AI Automation</span><b>Telegram AI Chatbot</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#vapi-call-agent"><span>AI Automation</span><b>Vapi Call Agent</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#vapi-call-agent"><span>AI Automation</span><b>Vapi Call Agent</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#gmail-to-google-sheets"><span>AI Automation</span><b>Gmail to Google Sheets</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#gmail-to-google-sheets"><span>AI Automation</span><b>Gmail to Google Sheets</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#telegram-task-assistant"><span>AI Automation</span><b>Telegram Task Assistant</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#telegram-task-assistant"><span>AI Automation</span><b>Telegram Task Assistant</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#youtube-thumbnail-generator"><span>AI Automation</span><b>YouTube Thumbnail Generator</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#youtube-thumbnail-generator"><span>AI Automation</span><b>YouTube Thumbnail Generator</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#el-vynce-telegram-assistant"><span>AI Automation</span><b>El Vynce Telegram Assistant</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#el-vynce-telegram-assistant"><span>AI Automation</span><b>El Vynce Telegram Assistant</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#meeting-follow-up-automation"><span>AI Automation</span><b>Meeting Follow-up Automation</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#meeting-follow-up-automation"><span>AI Automation</span><b>Meeting Follow-up Automation</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#legal-firm-booking-system"><span>AI Automation</span><b>Legal Firm Booking System</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#legal-firm-booking-system"><span>AI Automation</span><b>Legal Firm Booking System</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#telegram-reply-lead-bot"><span>AI Automation</span><b>Telegram Reply-Lead Bot</b><i>2026 · Built</i></a></li>
+        <li><a href="/work/#telegram-reply-lead-bot"><span>AI Automation</span><b>Telegram Reply-Lead Bot</b><i>2026 · Built</i></a></li>
         
-        <li><a href="/work#monk-mode"><span>Apps &amp; Software</span><b>Monk Mode</b><i>2026 · Live</i></a></li>
+        <li><a href="/work/#monk-mode"><span>Apps &amp; Software</span><b>Monk Mode</b><i>2026 · Live</i></a></li>
         
-        <li><a href="/work#crochet-bible"><span>Apps &amp; Software</span><b>Crochet Bible</b><i>2026 · Live</i></a></li>
+        <li><a href="/work/#crochet-bible"><span>Apps &amp; Software</span><b>Crochet Bible</b><i>2026 · Live</i></a></li>
         
-        <li><a href="/work#my-money"><span>Apps &amp; Software</span><b>My Money</b><i>2026 · Local</i></a></li>
+        <li><a href="/work/#my-money"><span>Apps &amp; Software</span><b>My Money</b><i>2026 · Local</i></a></li>
         
       </ul>
     </div>
@@ -144,11 +149,11 @@
 </section>
 
 <!-- the case files -->
-<section class="ix-sec ix-sec--alt ix-cases" aria-label="Case studies">
+<section class="ix-sec ix-sec--alt ix-cases" aria-labelledby="cases-title">
   <div class="wrap">
     <div class="ix-head">
   <p class="ix-index" data-reveal>02 / CASE FILES</p>
-  <h2 class="ix-h2 split">The <em>full</em> stories.</h2>
+  <h2 class="ix-h2 split" id="cases-title">The <em>full</em> stories.</h2>
   
 </div>
     <div class="filters" role="group" aria-label="Filter projects">
@@ -158,7 +163,7 @@
       <button class="filter" type="button" data-filter="saas" aria-pressed="false">Apps &amp; Software<sup></sup></button>
     </div>
     <div class="work-grid">
-      <a class="pcard" href="/work#el-vynce" data-cat="websites" data-slug="el-vynce" data-reveal style="--d:0.0s">
+      <a class="pcard" href="/work/#el-vynce" data-cat="websites" data-slug="el-vynce" data-reveal style="--d:0.0s">
   <div class="pcard__media pcard__media--violet">
     
 <div class="mock mock--violet" aria-hidden="true">
@@ -182,7 +187,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#sinamika-imessage-assistant" data-cat="automation" data-slug="sinamika-imessage-assistant" data-reveal style="--d:0.1s">
+</a><a class="pcard" href="/work/#sinamika-imessage-assistant" data-cat="automation" data-slug="sinamika-imessage-assistant" data-reveal style="--d:0.1s">
   <div class="pcard__media pcard__media--teal">
     
 <div class="mock mock--teal" aria-hidden="true">
@@ -206,7 +211,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#telegram-ai-chatbot" data-cat="automation" data-slug="telegram-ai-chatbot" data-reveal style="--d:0.0s">
+</a><a class="pcard" href="/work/#telegram-ai-chatbot" data-cat="automation" data-slug="telegram-ai-chatbot" data-reveal style="--d:0.0s">
   <div class="pcard__media pcard__media--violet">
     
 <div class="mock mock--violet" aria-hidden="true">
@@ -230,7 +235,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#vapi-call-agent" data-cat="automation" data-slug="vapi-call-agent" data-reveal style="--d:0.1s">
+</a><a class="pcard" href="/work/#vapi-call-agent" data-cat="automation" data-slug="vapi-call-agent" data-reveal style="--d:0.1s">
   <div class="pcard__media pcard__media--teal">
     
 <div class="mock mock--teal" aria-hidden="true">
@@ -254,7 +259,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#gmail-to-google-sheets" data-cat="automation" data-slug="gmail-to-google-sheets" data-reveal style="--d:0.0s">
+</a><a class="pcard" href="/work/#gmail-to-google-sheets" data-cat="automation" data-slug="gmail-to-google-sheets" data-reveal style="--d:0.0s">
   <div class="pcard__media pcard__media--white">
     
 <div class="mock mock--white" aria-hidden="true">
@@ -278,7 +283,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#telegram-task-assistant" data-cat="automation" data-slug="telegram-task-assistant" data-reveal style="--d:0.1s">
+</a><a class="pcard" href="/work/#telegram-task-assistant" data-cat="automation" data-slug="telegram-task-assistant" data-reveal style="--d:0.1s">
   <div class="pcard__media pcard__media--teal">
     
 <div class="mock mock--teal" aria-hidden="true">
@@ -302,7 +307,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#youtube-thumbnail-generator" data-cat="automation" data-slug="youtube-thumbnail-generator" data-reveal style="--d:0.0s">
+</a><a class="pcard" href="/work/#youtube-thumbnail-generator" data-cat="automation" data-slug="youtube-thumbnail-generator" data-reveal style="--d:0.0s">
   <div class="pcard__media pcard__media--violet">
     
 <div class="mock mock--violet" aria-hidden="true">
@@ -326,7 +331,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#el-vynce-telegram-assistant" data-cat="automation" data-slug="el-vynce-telegram-assistant" data-reveal style="--d:0.1s">
+</a><a class="pcard" href="/work/#el-vynce-telegram-assistant" data-cat="automation" data-slug="el-vynce-telegram-assistant" data-reveal style="--d:0.1s">
   <div class="pcard__media pcard__media--white">
     
 <div class="mock mock--white" aria-hidden="true">
@@ -350,7 +355,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#meeting-follow-up-automation" data-cat="automation" data-slug="meeting-follow-up-automation" data-reveal style="--d:0.0s">
+</a><a class="pcard" href="/work/#meeting-follow-up-automation" data-cat="automation" data-slug="meeting-follow-up-automation" data-reveal style="--d:0.0s">
   <div class="pcard__media pcard__media--teal">
     
 <div class="mock mock--teal" aria-hidden="true">
@@ -374,7 +379,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#legal-firm-booking-system" data-cat="automation" data-slug="legal-firm-booking-system" data-reveal style="--d:0.1s">
+</a><a class="pcard" href="/work/#legal-firm-booking-system" data-cat="automation" data-slug="legal-firm-booking-system" data-reveal style="--d:0.1s">
   <div class="pcard__media pcard__media--white">
     
 <div class="mock mock--white" aria-hidden="true">
@@ -398,7 +403,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#telegram-reply-lead-bot" data-cat="automation" data-slug="telegram-reply-lead-bot" data-reveal style="--d:0.0s">
+</a><a class="pcard" href="/work/#telegram-reply-lead-bot" data-cat="automation" data-slug="telegram-reply-lead-bot" data-reveal style="--d:0.0s">
   <div class="pcard__media pcard__media--violet">
     
 <div class="mock mock--violet" aria-hidden="true">
@@ -422,7 +427,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#monk-mode" data-cat="saas" data-slug="monk-mode" data-reveal style="--d:0.1s">
+</a><a class="pcard" href="/work/#monk-mode" data-cat="saas" data-slug="monk-mode" data-reveal style="--d:0.1s">
   <div class="pcard__media pcard__media--teal">
     
 <div class="mock mock--teal" aria-hidden="true">
@@ -449,7 +454,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#crochet-bible" data-cat="saas" data-slug="crochet-bible" data-reveal style="--d:0.0s">
+</a><a class="pcard" href="/work/#crochet-bible" data-cat="saas" data-slug="crochet-bible" data-reveal style="--d:0.0s">
   <div class="pcard__media pcard__media--white">
     
 <div class="mock mock--white" aria-hidden="true">
@@ -471,7 +476,7 @@
     <span class="pcard__arrow"><svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span>
   </div>
-</a><a class="pcard" href="/work#my-money" data-cat="saas" data-slug="my-money" data-reveal style="--d:0.1s">
+</a><a class="pcard" href="/work/#my-money" data-cat="saas" data-slug="my-money" data-reveal style="--d:0.1s">
   <div class="pcard__media pcard__media--violet">
     
 <div class="mock mock--violet" aria-hidden="true">
@@ -520,7 +525,7 @@
       <div class="modal__block"><h4>What we built</h4><p data-f="solution"></p></div>
       <div class="modal__block"><h4>The outcome</h4><p data-f="result"></p></div>
       <div class="modal__block"><h4>Built with</h4><div class="chips" data-f="stack"></div></div>
-      <a class="ix-btn" href="/book">Start a project like this <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+      <a class="ix-btn" href="/book/">Start a project like this <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
     </div>
   </div>
@@ -533,7 +538,7 @@
       <p class="ix-cta__kicker">Now booking projects</p>
       <h2 id="cta-title">Let’s build<br>together<em>.</em></h2>
       <p class="ix-cta__text">Websites, automations or software: tell us what you’re working on and book a free 30-minute strategy call. No pitch, just a clear plan.</p>
-      <a class="ix-cta__btn" href="/book">Book a strategy call <span><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+      <a class="ix-cta__btn" href="/book/">Book a strategy call <span><svg class="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
     </div>
     <ul class="ix-cta__list">
@@ -562,8 +567,8 @@
     <nav aria-label="Footer">
       <p class="footer__label">Explore</p>
       <div class="footer__links">
-        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services"><span class="wave-t">Services</span></a><a class="wave" href="/work"><span class="wave-t">Work</span></a><a class="wave" href="/about"><span class="wave-t">About</span></a>
-        <a class="wave" href="/book"><span class="wave-t">Book a call</span></a>
+        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services/"><span class="wave-t">Services</span></a><a class="wave" href="/work/"><span class="wave-t">Work</span></a><a class="wave" href="/about/"><span class="wave-t">About</span></a>
+        <a class="wave" href="/book/"><span class="wave-t">Book a call</span></a>
       </div>
     </nav>
 
@@ -590,23 +595,21 @@
 </svg></span></a>
   </div>
 
-  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=1796377236">
-    <script type="application/json">{"bookUrl": "/book", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=1796115113"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=1796136338"}, "year": 2026}</script>
+  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=deb4501770">
+    <script type="application/json">{"bookUrl": "/book/", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=0bd6e8c726"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=05b6efb9b9"}, "year": 2026}</script>
     <div class="ft-fallback wrap">
       <h2>Let’s build something <em>people notice.</em></h2>
       <p>Websites, automations and software for businesses that would rather be noticed than ignored.</p>
-      <a class="btn" href="/book">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
+      <a class="btn" href="/book/">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
 </svg></span></a>
       <p class="ft-copy">© 2026 Leo Builds. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
-  <div id="page-transition-root"></div>
   
-  <script type="module" src="/static/dist/islands/transition.js?v=1796377236"></script>
   
-  <script src="/static/dist/core.js?v=1796377235" defer></script>
-  <script src="/static/dist/work.js?v=1796377235" defer></script>
+  <script src="/static/dist/core.js?v=c8cfdd425e" defer></script>
+  <script src="/static/dist/work.js?v=dc9fc0cd5c" defer></script>
 </body>
 </html>

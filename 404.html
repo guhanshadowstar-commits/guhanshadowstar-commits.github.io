@@ -10,18 +10,22 @@
   <meta property="og:site_name" content="Leo Builds">
   <meta property="og:title" content="Page not found — Leo Builds">
   <meta property="og:description" content="Leo Builds designs premium websites, builds quiet business automations and ships software that works. Book a free strategy call.">
-  <link rel="icon" href="/static/img/favicon.svg?v=1796046144" type="image/svg+xml">
+  <meta name="twitter:card" content="summary">
+  
+  <link rel="icon" href="/static/img/favicon.svg?v=fcb4a839ae" type="image/svg+xml">
 
-  <!-- Google Fonts (free): Bebas Neue · Silkscreen · Outfit -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-
+  <!-- Self-hosted fonts, fetched before the CSS asks for them -->
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/outfit-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/silkscreen-latin-400-normal.woff2" crossorigin>
+  
   <!-- ONE core stylesheet + ONE core script for every page; "branch" files below load only where needed -->
-  <link rel="stylesheet" href="/static/dist/core.css?v=1796377235">
+  <link rel="stylesheet" href="/static/dist/core.css?v=74b16d249a">
   
   
-  <script src="/static/js/boot.js?v=1796038640"></script>
+  <script src="/static/js/boot.js?v=26e02bcb01"></script>
+  <!-- Prepare a page as soon as its link is hovered or touched, so the click is instant -->
+  <script type="speculationrules">{"prerender": [{"eagerness": "moderate", "where": {"href_matches": ["/", "/services{/}?", "/work{/}?", "/about{/}?", "/book{/}?"]}}]}</script>
 </head>
 <body id="top" class="page-site ix">
   <a class="skip" href="#main">Skip to content</a>
@@ -34,10 +38,10 @@
       <span class="brand__role">WEB · AUTOMATION · SOFTWARE</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="/">Home</a><a href="/services">Services</a><a href="/work">Work</a><a href="/about">About</a>
+      <a href="/">Home</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/about/">About</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav__book" href="/book">
+      <a class="nav__book" href="/book/">
         <span>Book a call</span>
         
         <span class="nav__spider-rig" aria-hidden="true">
@@ -70,8 +74,8 @@
   </header>
 
   <div class="menu" id="menu">
-    <a href="/" style="--i:0">Home</a><a href="/services" style="--i:1">Services</a><a href="/work" style="--i:2">Work</a><a href="/about" style="--i:3">About</a>
-    <a href="/book" style="--i:4">Book a call</a>
+    <a href="/" style="--i:0">Home</a><a href="/services/" style="--i:1">Services</a><a href="/work/" style="--i:2">Work</a><a href="/about/" style="--i:3">About</a>
+    <a href="/book/" style="--i:4">Book a call</a>
     <p class="menu__foot">hello@leobuilds.studio<br>+91 00000 00000</p>
   </div>
 
@@ -87,7 +91,7 @@
   <div class="ix-actions">
     <a class="ix-btn" href="/">Back home <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
-    <a class="ix-btn ix-btn--ghost" href="/book">Book a call <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
+    <a class="ix-btn ix-btn--ghost" href="/book/">Book a call <span><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/>
 </svg></span></a>
   </div>
 </div>
@@ -110,8 +114,8 @@
     <nav aria-label="Footer">
       <p class="footer__label">Explore</p>
       <div class="footer__links">
-        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services"><span class="wave-t">Services</span></a><a class="wave" href="/work"><span class="wave-t">Work</span></a><a class="wave" href="/about"><span class="wave-t">About</span></a>
-        <a class="wave" href="/book"><span class="wave-t">Book a call</span></a>
+        <a class="wave" href="/"><span class="wave-t">Home</span></a><a class="wave" href="/services/"><span class="wave-t">Services</span></a><a class="wave" href="/work/"><span class="wave-t">Work</span></a><a class="wave" href="/about/"><span class="wave-t">About</span></a>
+        <a class="wave" href="/book/"><span class="wave-t">Book a call</span></a>
       </div>
     </nav>
 
@@ -138,23 +142,21 @@
 </svg></span></a>
   </div>
 
-  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=1796377236">
-    <script type="application/json">{"bookUrl": "/book", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=1796115113"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=1796136338"}, "year": 2026}</script>
+  <div class="finale" id="footer-root" data-island="footer" data-src="/static/dist/islands/footer.js?v=deb4501770">
+    <script type="application/json">{"bookUrl": "/book/", "brand": "Leo Builds", "email": "hello@leobuilds.studio", "me": {"alt": "Leo Builds \u2014 your host, hands in pockets", "glints": [{"delay": 0.0, "size": 22, "x": 44, "y": 26}, {"delay": 1.1, "size": 20, "x": 58, "y": 28}, {"delay": 2.2, "size": 18, "x": 53, "y": 34}, {"delay": 0.6, "size": 26, "x": 55, "y": 40}, {"delay": 1.7, "size": 18, "x": 86, "y": 54.5}, {"delay": 0.4, "size": 24, "x": 26, "y": 95.5}, {"delay": 1.5, "size": 24, "x": 79, "y": 95}], "src": "/static/img/me/footer-me.webp?v=0bd6e8c726"}, "signals": [{"lab": "AI \u00b7 First line", "line": "Your listings are stunning \u2014 the site is slow \u2014", "rc": "route", "reply": "Can you rebuild it before spring?", "rtag": "Interested", "signal": "Aurelia Estates\u2019 site takes 6s to load", "tag": "Website", "tc": "caution"}, {"lab": "AI \u00b7 First line", "line": "Your front desk is buried in repeat questions \u2014", "rc": "plain", "reply": "Can an AI agent handle the FAQs?", "rtag": "Question", "signal": "Nova Clinic answers 140 WhatsApps a day", "tag": "Automation", "tc": "route"}, {"lab": "AI \u00b7 Why now", "line": "Ship the MVP in weeks, not quarters", "rc": "caution", "reply": "Talk to our CTO \u2014 Thursday?", "rtag": "Referral", "signal": "Kinetic is validating a CRM idea", "tag": "SaaS", "tc": "caution"}, {"lab": "Step 1 \u00b7 Email", "line": "An AI concierge that never sleeps", "rc": "route", "reply": "Let\u2019s book a call this week.", "rtag": "Interested", "signal": "Maison Verde loses carts after hours", "tag": "Store", "tc": "route"}], "sprite": {"cols": 5, "rows": 4, "src": "/static/img/peeps.webp?v=05b6efb9b9"}, "year": 2026}</script>
     <div class="ft-fallback wrap">
       <h2>Let’s build something <em>people notice.</em></h2>
       <p>Websites, automations and software for businesses that would rather be noticed than ignored.</p>
-      <a class="btn" href="/book">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
+      <a class="btn" href="/book/">Book a strategy call <span class="btn__icon"><svg class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/>
 </svg></span></a>
       <p class="ft-copy">© 2026 Leo Builds. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
-  <div id="page-transition-root"></div>
   
-  <script type="module" src="/static/dist/islands/transition.js?v=1796377236"></script>
   
-  <script src="/static/dist/core.js?v=1796377235" defer></script>
+  <script src="/static/dist/core.js?v=c8cfdd425e" defer></script>
   
 </body>
 </html>
